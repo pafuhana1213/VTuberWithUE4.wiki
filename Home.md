@@ -6,4 +6,7 @@ Oculus：https://www.oculus.com/setup/
 Vive：https://www.vive.com/jp/setup/
 
 # 基本的な使い方
+VRPreviewを実行後、VRHMDの画面はキャラクタの視界が映り、モニタにはキャラクタを映す第三者視点の映像が表示されます。このモニタ映像をOBSなどの配信ソフトに渡して配信する形になっています。OBSのクロマキー機能を使う場合は、**BP_CaptureCamera**の**Use Green Backプロパティ**を有効にしてください。キャラクタ以外を緑で塗りつぶすようになります。
+
+
 
